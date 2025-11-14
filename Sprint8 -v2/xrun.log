@@ -1,0 +1,162 @@
+xrun(64): 24.03-s005: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s005: Started on Mar 18, 2025 at 08:39:29 -03
+xrun
+	-gui
+	-access +rw
+	Mod_Teste.sv
+xrun: *W,SAVEENV: Failed to open up the internal environment files (env.d).
+file: Mod_Teste.sv
+input   CLOCK_27, CLOCK_50, 
+               |
+xmvlog: *W,NODNTW (Mod_Teste.sv,4|15): Implicit net port (CLOCK_27) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+input   CLOCK_27, CLOCK_50, 
+                         |
+xmvlog: *W,NODNTW (Mod_Teste.sv,4|25): Implicit net port (CLOCK_50) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+input  [3:0]  KEY, 
+                |
+xmvlog: *W,NODNTW (Mod_Teste.sv,6|16): Implicit net port (KEY) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+input  [17:0]  SW, 
+                |
+xmvlog: *W,NODNTW (Mod_Teste.sv,7|16): Implicit net port (SW) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output  [0:6]  HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7, 
+                  |
+xmvlog: *W,NODNTW (Mod_Teste.sv,9|18): Implicit net port (HEX0) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output  [0:6]  HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7, 
+                        |
+xmvlog: *W,NODNTW (Mod_Teste.sv,9|24): Implicit net port (HEX1) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output  [0:6]  HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7, 
+                              |
+xmvlog: *W,NODNTW (Mod_Teste.sv,9|30): Implicit net port (HEX2) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output  [0:6]  HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7, 
+                                    |
+xmvlog: *W,NODNTW (Mod_Teste.sv,9|36): Implicit net port (HEX3) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output  [0:6]  HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7, 
+                                          |
+xmvlog: *W,NODNTW (Mod_Teste.sv,9|42): Implicit net port (HEX4) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output  [0:6]  HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7, 
+                                                |
+xmvlog: *W,NODNTW (Mod_Teste.sv,9|48): Implicit net port (HEX5) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output  [0:6]  HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7, 
+                                                      |
+xmvlog: *W,NODNTW (Mod_Teste.sv,9|54): Implicit net port (HEX6) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output  [0:6]  HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7, 
+                                                            |
+xmvlog: *W,NODNTW (Mod_Teste.sv,9|60): Implicit net port (HEX7) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output  [8:0]  LEDG, 
+                  |
+xmvlog: *W,NODNTW (Mod_Teste.sv,10|18): Implicit net port (LEDG) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output  [17:0]  LEDR, 
+                   |
+xmvlog: *W,NODNTW (Mod_Teste.sv,11|19): Implicit net port (LEDR) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output   UART_TXD, 
+                |
+xmvlog: *W,NODNTW (Mod_Teste.sv,13|16): Implicit net port (UART_TXD) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+input   UART_RXD, 
+               |
+xmvlog: *W,NODNTW (Mod_Teste.sv,14|15): Implicit net port (UART_RXD) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+inout  [7:0]  LCD_DATA, 
+                     |
+xmvlog: *W,NODNTW (Mod_Teste.sv,15|21): Implicit net port (LCD_DATA) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output   LCD_ON, LCD_BLON, LCD_RW, LCD_EN, LCD_RS, 
+              |
+xmvlog: *W,NODNTW (Mod_Teste.sv,16|14): Implicit net port (LCD_ON) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output   LCD_ON, LCD_BLON, LCD_RW, LCD_EN, LCD_RS, 
+                        |
+xmvlog: *W,NODNTW (Mod_Teste.sv,16|24): Implicit net port (LCD_BLON) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output   LCD_ON, LCD_BLON, LCD_RW, LCD_EN, LCD_RS, 
+                                |
+xmvlog: *W,NODNTW (Mod_Teste.sv,16|32): Implicit net port (LCD_RW) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output   LCD_ON, LCD_BLON, LCD_RW, LCD_EN, LCD_RS, 
+                                        |
+xmvlog: *W,NODNTW (Mod_Teste.sv,16|40): Implicit net port (LCD_EN) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+output   LCD_ON, LCD_BLON, LCD_RW, LCD_EN, LCD_RS, 
+                                                |
+xmvlog: *W,NODNTW (Mod_Teste.sv,16|48): Implicit net port (LCD_RS) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+inout  [35:0]  GPIO_0, GPIO_1 
+                    |
+xmvlog: *W,NODNTW (Mod_Teste.sv,18|20): Implicit net port (GPIO_0) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+inout  [35:0]  GPIO_0, GPIO_1 
+                            |
+xmvlog: *W,NODNTW (Mod_Teste.sv,18|28): Implicit net port (GPIO_1) is not allowed since `default_nettype is declared as 'none'; 'wire' used instead [19.2(IEEE 2001)].
+	module worklib.Mod_Teste:sv
+		errors: 0, warnings: 24
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+LCD_TEST MyLCD (  
+             |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,26|13): instance 'Mod_Teste.MyLCD' of design unit 'LCD_TEST' is unresolved in 'worklib.Mod_Teste:sv'.
+RegisterFile u0(.clk(KEY[1]),.we3(w_RegWrite),.wa3(w_Inst[11:7])
+              |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,66|14): instance 'Mod_Teste.u0' of design unit 'RegisterFile' is unresolved in 'worklib.Mod_Teste:sv'.
+	ULA u1 (.SrcA(w_rd1SrcA), .SrcB(w_SrcB), .ULAControl(w_ULAControl[2:0]),
+	     |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,73|6): instance 'Mod_Teste.u1' of design unit 'ULA' is unresolved in 'worklib.Mod_Teste:sv'.
+	Mux21 u2(.in_a(w_rd2),.in_b(w_Imm),.sel(w_ULASrc),.out(w_SrcB));//Mux de seleção de entrada da ULA
+	       |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,76|8): instance 'Mod_Teste.u2' of design unit 'Mux21' is unresolved in 'worklib.Mod_Teste:sv'.
+	ControlUnit u3(.Op(w_Inst[6:0]),.Funct3(w_Inst[14:12])
+	             |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,78|14): instance 'Mod_Teste.u3' of design unit 'ControlUnit' is unresolved in 'worklib.Mod_Teste:sv'.
+	ExtensorSinal u4 (.imm(w_MImm),.extended(w_Imm));
+	               |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,83|16): instance 'Mod_Teste.u4' of design unit 'ExtensorSinal' is unresolved in 'worklib.Mod_Teste:sv'.
+	PC u5(.clk(KEY[1]),.rst(KEY[0]),.PCin(w_PCn),.PC(w_PC));
+	    |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,85|5): instance 'Mod_Teste.u5' of design unit 'PC' is unresolved in 'worklib.Mod_Teste:sv'.
+	Pc4 u6(.w_pc(w_PC),.PCp4(w_PCp4));
+	     |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,87|6): instance 'Mod_Teste.u6' of design unit 'Pc4' is unresolved in 'worklib.Mod_Teste:sv'.
+	InstructionMemory u7(.A(w_PC),.RD(w_Inst));	
+	                   |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,90|20): instance 'Mod_Teste.u7' of design unit 'InstructionMemory' is unresolved in 'worklib.Mod_Teste:sv'.
+	Mux21 u8(.in_a(w_ULAResult),.in_b(w_RData),.sel(w_ResultSrc),.out(w_Wd3));//Mux de seleção de entrada do registrador de destino
+	       |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,92|8): instance 'Mod_Teste.u8' of design unit 'Mux21' is unresolved in 'worklib.Mod_Teste:sv'.
+	Mux41 u9(.in_a({w_Inst[31],w_Inst[31:20]}),
+	       |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,94|8): instance 'Mod_Teste.u9' of design unit 'Mux41' is unresolved in 'worklib.Mod_Teste:sv'.
+	memory u10(.clk(KEY[1]),.reset(KEY[0]),
+	         |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,99|10): instance 'Mod_Teste.u10' of design unit 'memory' is unresolved in 'worklib.Mod_Teste:sv'.
+	andi u11 (.in_a(w_Branch), .in_b(w_Zero), .out(w_PCSrc));// calcula o endereço de desvio
+	       |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,102|8): instance 'Mod_Teste.u11' of design unit 'andi' is unresolved in 'worklib.Mod_Teste:sv'.
+	Mux21 u12(.in_a(w_PCp4),.in_b(w_ImmPC),.sel(w_PCSrc),.out(w_PCn));//Mux de seleção para a entrada do PC
+	        |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,105|9): instance 'Mod_Teste.u12' of design unit 'Mux21' is unresolved in 'worklib.Mod_Teste:sv'.
+	AdderImm u13(.pc(w_PC),.imm(w_Imm),.branch_addr(w_ImmPC));// calcula o endereço de desvio funciona
+	           |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,107|12): instance 'Mod_Teste.u13' of design unit 'AdderImm' is unresolved in 'worklib.Mod_Teste:sv'.
+	decoder47 hex0 (.in(w_Inst[3:0]),.out(HEX0));
+	             |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,109|14): instance 'Mod_Teste.hex0' of design unit 'decoder47' is unresolved in 'worklib.Mod_Teste:sv'.
+	decoder47 hex1 (.in(w_Inst[7:4]),.out(HEX1));
+	             |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,110|14): instance 'Mod_Teste.hex1' of design unit 'decoder47' is unresolved in 'worklib.Mod_Teste:sv'.
+	decoder47 hex2 (.in(w_Inst[11:8]),.out(HEX2));
+	             |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,111|14): instance 'Mod_Teste.hex2' of design unit 'decoder47' is unresolved in 'worklib.Mod_Teste:sv'.
+	decoder47 hex3 (.in(w_Inst[15:12]),.out(HEX3));
+	             |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,112|14): instance 'Mod_Teste.hex3' of design unit 'decoder47' is unresolved in 'worklib.Mod_Teste:sv'.
+	decoder47 hex4 (.in(w_Inst[19:16]),.out(HEX4));
+	             |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,113|14): instance 'Mod_Teste.hex4' of design unit 'decoder47' is unresolved in 'worklib.Mod_Teste:sv'.
+	decoder47 hex5 (.in(w_Inst[23:20]),.out(HEX5));
+	             |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,114|14): instance 'Mod_Teste.hex5' of design unit 'decoder47' is unresolved in 'worklib.Mod_Teste:sv'.
+	decoder47 hex6 (.in(w_Inst[27:24]),.out(HEX6));
+	             |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,115|14): instance 'Mod_Teste.hex6' of design unit 'decoder47' is unresolved in 'worklib.Mod_Teste:sv'.
+	decoder47 hex7 (.in(w_Inst[31:28]),.out(HEX7));
+	             |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,116|14): instance 'Mod_Teste.hex7' of design unit 'decoder47' is unresolved in 'worklib.Mod_Teste:sv'.
+	Parallel_IN u14(.address(w_ULAResult),.mem_data(w_RData),
+	              |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,119|15): instance 'Mod_Teste.u14' of design unit 'Parallel_IN' is unresolved in 'worklib.Mod_Teste:sv'.
+	Parallel_out u15(.clk(KEY[1]),.rst(KEY[0]),.en(w_MemWrite),
+	               |
+xmelab: *E,CUVMUR (./Mod_Teste.sv,122|16): instance 'Mod_Teste.u15' of design unit 'Parallel_out' is unresolved in 'worklib.Mod_Teste:sv'.
+xrun: *E,ELBERR: Error (*E) or soft error (*SE) occurred during elaboration (status 1), exiting.
+TOOL:	xrun(64)	24.03-s005: Exiting on Mar 18, 2025 at 08:39:29 -03  (total: 00:00:00)

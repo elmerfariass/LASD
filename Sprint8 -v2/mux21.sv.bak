@@ -1,0 +1,18 @@
+module mux21(
+input logic in[17:0],
+output logic ledr[17:0], ledg[8:0]
+ );
+ 
+ assign ledr[17:0]= in[17:0];
+ always_comb begin
+case (in[17])
+	1'b1:ledg[8:0]= in[15:8];
+	1'b0:ledg[8:0]= in[7:0];
+
+endcase
+
+
+end 
+
+
+endmodule

@@ -1,0 +1,4 @@
+#e1(11Mar2025:12:03:14): source ./xcelium.d/env.d/env.history.11Mar2025_12_03_14
+s1(11Mar2025:12:03:14):  xrun -gui -access +rw Mod_Teste.sv 
+#e2(18Mar2025:08:39:29): source ./xcelium.d/env.d/env.history.18Mar2025_08_39_29
+s2(18Mar2025:08:39:29):  xrun -gui -access +rw Mod_Teste.sv 
